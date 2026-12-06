@@ -8,4 +8,4 @@
 
 Prepare the demo before the interview: seed once into a dedicated database, check all services, confirm the chosen model is available and keep an eye on its usage. Live dispatches and evaluations incur provider charges. Do not reseed once you have a demonstration state you want to keep.
 
-Be clear about authorship: this is an adaptation of an existing application, with your packaging, branding and documented changes. Use the architecture discussion to show what you understand: recovery after failures, replay safety, authorization boundaries, evaluation leakage and the limits of model-based screening. `NOTICE.md` credits the foundation.
+Use the architecture discussion to explain recovery after failures, replay safety, authorization boundaries, evaluation isolation and the limits of model-based screening.

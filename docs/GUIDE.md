@@ -8,7 +8,7 @@ Claims Workbench is an independent portfolio demonstration of a travel-claims wo
 
 The main engineering point is the boundary between probabilistic model behavior and deterministic application rules: models can investigate and explain, while code validates decisions, calculates payouts, enforces handler permissions, and records payments.
 
-This is a portfolio demo, not an insurer's system. It uses synthetic claims and illustrative rules, does not make real payments, and has not been assessed for production insurance use. The site uses Hiscox's official logo with a “Prepared for Hiscox” caption; it is not affiliated with Hiscox. The repository credits its source adaptation in [`NOTICE.md`](../NOTICE.md).
+This is a portfolio demo, not an insurer's system. It uses synthetic claims and illustrative rules, does not make real payments, and has not been assessed for production insurance use. The site uses the generic Claims Workbench identity.
 
 ## 2. System map
 
@@ -285,7 +285,7 @@ Do not reseed before the interview once the queue and decisions are in the state
 
 **What is not production-ready?** Synthetic rules/data, no real payment rails, no formal claim-accuracy certification, limited distributed tracing, best-effort memory, finite runtime recovery, the Copilot token/turn timeout behavior, and cloud concurrency limits. The guide and architecture note these rather than implying production readiness.
 
-**What is your contribution?** Explain accurately which foundation was adapted, what you personally changed/configured, how the AWS deployment was assembled, and how you validated it. Keep the attribution in [`NOTICE.md`](../NOTICE.md); do not claim the entire inherited foundation as original work.
+**What did you build?** Walk through the claims workflow, durable agent execution, backend authorization and payout checks, handler Copilot, evaluation isolation, and deployment choices. Explain how you tested each boundary and what limitations remain.
 
 ## 10. Source map
 

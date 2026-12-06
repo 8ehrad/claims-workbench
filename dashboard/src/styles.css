@@ -2374,30 +2374,9 @@ fieldset.panel legend + * {
   }
 }
 
-.brand-logo {
-  display: flex;
-  align-items: center;
-  background: #ffffff;
-  padding: 4px 8px;
-  border-radius: 4px;
-}
-.brand-logo img {
-  display: block;
-  object-fit: contain;
-}
-.brand-copy {
-  display: grid;
-  gap: 2px;
-  line-height: 1.2;
-}
 .brand-name {
   font-size: 0.98rem;
   letter-spacing: -0.025em;
-}
-.brand-caption {
-  font-size: 0.7rem;
-  font-weight: 400;
-  color: var(--sea-mist);
 }
 @media (max-width: 600px) {
   .brand {

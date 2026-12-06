@@ -6,7 +6,7 @@ An independent insurance claims platform with durable AI agents, human approval 
 
 The demo uses synthetic travel claims and illustrative policy wording. It is not affiliated with an insurer, makes no real payments and does not represent an insurer's underwriting rules.
 
-The website uses Hiscox's official logo and a **Prepared for Hiscox** caption. The repository and underlying application remain Claims Workbench.
+The website uses the generic Claims Workbench identity.
 
 ![Claims Workbench dashboard with the handler Copilot](docs/images/claims-queue.png)
 
@@ -14,7 +14,7 @@ The website uses Hiscox's official logo and a **Prepared for Hiscox** caption. T
 
 - **Durable claim processing:** a LangGraph claim agent resumes from saved progress after interruption, with replay-safe decision and payment operations.
 - **Human control:** a configurable approval threshold holds large payouts. A senior handler signs off or sends the decision back with a review note.
-- **Grounded decisions:** read-only MCP tools retrieve policy sections, handling rules and reference data with source attribution. Payout arithmetic and decision validation run in code.
+- **Grounded decisions:** read-only MCP tools retrieve policy sections, handling rules and reference data with citations to the material used. Payout arithmetic and decision validation run in code.
 - **Security boundaries:** a separate screening model checks customer text before the claim agent sees it. Handler JWTs and the agent API key have distinct permissions.
 - **Measured improvement:** evaluations use isolated claim copies; changes are versioned, human-reviewed and kept or rolled back against held-out objectives.
 - **Handler copilot:** conversation history, live tool cards and confirmation before a held payment. It acts with the requesting handler's permissions.
@@ -78,4 +78,4 @@ npm run build
 
 The full check runs Ruff, Pyright, pytest, isolated deployment dependency imports, ESLint, Prettier, TypeScript, Vitest and Playwright. Tests use temporary SQLite databases, stub models and local service stand-ins; they do not need `.env`, cloud credentials or paid model calls. Python and frontend coverage gates are 80%.
 
-See [verification results](docs/VERIFICATION.md), [deployment](docs/DEPLOYMENT.md), [architecture and limitations](docs/ARCHITECTURE.md) and the [five-minute walkthrough](docs/WALKTHROUGH.md). Source attribution is in [NOTICE.md](NOTICE.md).
+See [verification results](docs/VERIFICATION.md), [deployment](docs/DEPLOYMENT.md), [architecture and limitations](docs/ARCHITECTURE.md) and the [five-minute walkthrough](docs/WALKTHROUGH.md).

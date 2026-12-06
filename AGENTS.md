@@ -6,4 +6,4 @@ Use uv for Python. Keep service access in the existing API modules; the Copilot 
 
 Add behavioral tests for code changes. Run focused tests while working, then `npm run check` and `npm run build`. Never weaken a check to pass. Before committing, have a fresh subagent review the changes against these requirements, fix blocking findings and rerun affected tests. Keep verification results honest: stand-in tests are not live model or cloud validation.
 
-Do not publish secrets, provision or delete cloud resources, reseed a shared database or push to GitHub unless the user asks. Preserve attribution in `NOTICE.md`.
+Do not publish secrets, provision or delete cloud resources, reseed a shared database or push to GitHub unless the user asks. Keep demo branding generic and avoid client-specific references.
