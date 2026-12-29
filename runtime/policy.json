@@ -5,7 +5,7 @@
       "Sid": "CallTheGateway",
       "Effect": "Allow",
       "Action": "bedrock-agentcore:InvokeGateway",
-      "Resource": "arn:aws:bedrock-agentcore:*:*:gateway/claims-workbench-gateway-*"
+      "Resource": "arn:aws:bedrock-agentcore:*:*:gateway/claimsworkbench-gateway-*"
     },
     {
       "Sid": "UseTheMemory",
@@ -18,7 +18,7 @@
         "bedrock-agentcore:ListMemoryRecords",
         "bedrock-agentcore:GetMemoryRecord"
       ],
-      "Resource": "arn:aws:bedrock-agentcore:*:*:memory/claims_workbench_memory-*"
+      "Resource": "arn:aws:bedrock-agentcore:*:*:memory/claimsworkbench_memory-*"
     }
   ]
 }

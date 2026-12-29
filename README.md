@@ -50,11 +50,11 @@ Copy `.env.example` to `.env` (`cp .env.example .env` on macOS/Linux; `Copy-Item
 
 Create Supabase Auth users matching the synthetic handlers:
 
-| Email | Role |
-| --- | --- |
-| `dana.whitfield@claims-demo.example` | Senior handler; sign-off, settings and improvement approval |
-| `marcus.oyelaran@claims-demo.example` | Handler; no over-limit sign-off |
-| `priya.raman@claims-demo.example` | Handler; no over-limit sign-off |
+| Email                                 | Role                                                        |
+| ------------------------------------- | ----------------------------------------------------------- |
+| `dana.whitfield@claims-demo.example`  | Senior handler; sign-off, settings and improvement approval |
+| `marcus.oyelaran@claims-demo.example` | Handler; no over-limit sign-off                             |
+| `priya.raman@claims-demo.example`     | Handler; no over-limit sign-off                             |
 
 Use passwords you set yourself; this repository contains no live credentials. `HANDLER_PASSWORD` is only for manual browser verification and does not create Auth users.
 
@@ -78,4 +78,4 @@ npm run build
 
 The full check runs Ruff, Pyright, pytest, isolated deployment dependency imports, ESLint, Prettier, TypeScript, Vitest and Playwright. Tests use temporary SQLite databases, stub models and local service stand-ins; they do not need `.env`, cloud credentials or paid model calls. Python and frontend coverage gates are 80%.
 
-See [verification results](docs/VERIFICATION.md), [deployment](docs/DEPLOYMENT.md), [architecture and limitations](docs/ARCHITECTURE.md) and the [five-minute walkthrough](docs/WALKTHROUGH.md).
+See the [interview guide](docs/GUIDE.md) for the complete system map, authentication, guardrails, observability and demo preparation; [verification results](docs/VERIFICATION.md), [deployment](docs/DEPLOYMENT.md), [architecture and limitations](docs/ARCHITECTURE.md) and the [five-minute walkthrough](docs/WALKTHROUGH.md).

@@ -1,5 +1,5 @@
 import { AgentCoreApplication, type AgentCoreApplicationProps } from '@aws/agentcore-cdk';
-import { CfnResource, Stack, Validations, type StackProps } from 'aws-cdk-lib';
+import { Stack, type StackProps } from 'aws-cdk-lib';
 import { Construct } from 'constructs';
 import { execFileSync } from 'child_process';
 import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from 'fs';
@@ -33,7 +33,6 @@ export class AgentCoreStack extends Stack {
     }
 
     this.application = new AgentCoreApplication(this, 'Application', props.application);
-    useRuntimeV2(this);
 
     const localFile = join(root, 'agentcore', '.env.local');
     const local = existsSync(localFile) ? parseEnv(readFileSync(localFile, 'utf8')) : {};
@@ -44,21 +43,6 @@ export class AgentCoreStack extends Stack {
           this.application.runtime(runtime.name).addEnvironmentVariable(name, value);
         }
       }
-    }
-  }
-}
-
-/**
- * Put every runtime in the stack on Runtime's platform version V2, which starts each new
- * session from a snapshot taken after the code's import. The CLI has no setting for it yet,
- * so this sets the CloudFormation property on the runtime the construct makes.
- */
-function useRuntimeV2(stack: Stack): void {
-  for (const child of stack.node.findAll()) {
-    if (CfnResource.isCfnResource(child) && child.cfnResourceType === 'AWS::BedrockAgentCore::Runtime') {
-      child.addPropertyOverride('PlatformVersion', 'V2');
-      // The CDK's copy of CloudFormation's schema predates the property, and warns
-      Validations.of(child).acknowledge({ id: 'CloudFormation-Validate::F3002', reason: 'The CDK predates PlatformVersion' });
     }
   }
 }
